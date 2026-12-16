@@ -141,3 +141,20 @@
 		display: none !important;
 	}
 }
+
+/* ---- Footnotes / references (every blog page) ---------------------------- */
+.footnotes {
+	max-width: var(--prose-max);
+	margin: var(--space-6, 2rem) auto var(--space-4);
+	padding: var(--space-4) var(--space-4) 0;
+	border-top: 1px solid var(--border, rgba(127, 127, 127, .35));
+	font-size: .85rem;
+	line-height: 1.55;
+	color: var(--text-muted);
+}
+.footnotes h4 { margin: 0 0 .5rem; font-size: 1rem; text-align: left; color: inherit; }
+.footnotes ol, .footnotes ul { margin: 0 0 .75rem; padding-left: 1.4rem; }
+.footnotes li { margin-bottom: .35rem; }
+.footnotes a { overflow-wrap: anywhere; }
+.footnotes .fn-note { font-style: italic; }
+sup.fn a { text-decoration: none; padding: 0 1px; }
